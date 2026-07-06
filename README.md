@@ -15,15 +15,15 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaik-sumaiyya-a028b92ba)
 [![Gmail](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumaiyyashaik07@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-github)
+[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumaiyya-07)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=your-github&color=7C3AED&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/your-github?style=flat-square&color=6D28D9&label=FOLLOWERS)
-![Stars](https://img.shields.io/github/stars/your-github?style=flat-square&color=8B5CF6&label=STARS)
+![Profile Views](https://komarev.com/ghpvc/?username=sumaiyya-07&color=7C3AED&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/sumaiyya-07?style=flat-square&color=6D28D9&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/sumaiyya-07?style=flat-square&color=8B5CF6&label=STARS)
 
 </div>
 
@@ -109,7 +109,7 @@ AI-powered mock interview platform generating personalized interview questions f
 | **Performance** | Real-time voice input & instant AI feedback |
 | **Security** | Proctoring: camera monitoring + tab-switch detection |
 | **Impact** | Measurable improvement in users' mock interview performance |
-| **Repository** | [GitHub](https://github.com/your-github/voicehire) · [Live](https://voicehire07.vercel.app) |
+| **Repository** | [GitHub](https://github.com/sumaiyya-07/voicehire) · [Live](https://voicehire07.vercel.app) |
 
 </details>
 
@@ -126,7 +126,7 @@ AI-powered quiz generation platform creating personalized quizzes based on user-
 | **Performance** | Instant feedback with real-time scoring |
 | **Security** | Session-based history tracking per user |
 | **Impact** | Used to generate quizzes for question papers and class competitions |
-| **Repository** | [GitHub](https://github.com/your-github/quiz-generator) · [Live](#) |
+| **Repository** | [GitHub](https://github.com/sumaiyya-07/quiz-generator) · [Live](#) |
 
 </details>
 
@@ -143,7 +143,7 @@ Layered full-stack cab booking application with a complete React frontend featur
 | **Performance** | Real-time tracking layer (in progress) |
 | **Security** | Layered API architecture with auth planned |
 | **Impact** | End-to-end booking flow from request to confirmation |
-| **Repository** | [GitHub](https://github.com/your-github/cab-booking) |
+| **Repository** | [GitHub](https://github.com/Ahmedkhan-07/ucab) |
 
 </details>
 
@@ -204,7 +204,7 @@ Designing and shipping full-stack products end-to-end — from architecture to d
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange)](https://leetcode.com/your-leetcode)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange)](https://leetcode.com/u/sumaiyya_07)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](#)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](#)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](#)
@@ -217,10 +217,10 @@ Designing and shipping full-stack products end-to-end — from architecture to d
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=your-github&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sumaiyya-07&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaiyya-07&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=c9d1d9"/>
 
-<img src="https://streak-stats.demolab.com?user=your-github&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
+<img src="https://streak-stats.demolab.com?user=sumaiyya-07&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA"/>
 
 </div>
 
@@ -230,7 +230,7 @@ Designing and shipping full-stack products end-to-end — from architecture to d
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=your-github&theme=radical&no-frame=true&margin-w=15&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=sumaiyya-07&theme=radical&no-frame=true&margin-w=15&column=7"/>
 
 </div>
 
@@ -240,7 +240,7 @@ Designing and shipping full-stack products end-to-end — from architecture to d
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github&theme=react-dark&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=ffffff&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sumaiyya-07&theme=react-dark&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=ffffff&hide_border=true"/>
 
 </div>
 
@@ -250,7 +250,7 @@ Designing and shipping full-stack products end-to-end — from architecture to d
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/your-github/your-github/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/sumaiyya-07/sumaiyya-07/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
@@ -282,8 +282,8 @@ current_focus:
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/-sumaiyyashaik07@gmail.com-6D28D9?style=flat-square&logo=gmail&logoColor=white)](mailto:sumaiyyashaik07@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![GitHub](https://img.shields.io/badge/-Follow_on_GitHub-4C1D95?style=flat-square&logo=github&logoColor=white)](https://github.com/your-github)
+[![LinkedIn](https://img.shields.io/badge/-Connect_on_LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shaik-sumaiyya-a028b92ba)
+[![GitHub](https://img.shields.io/badge/-Follow_on_GitHub-4C1D95?style=flat-square&logo=github&logoColor=white)](https://github.com/sumaiyya-07)
 [![Portfolio](https://img.shields.io/badge/-View_Portfolio-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio-link.vercel.app)
 
 </div>
